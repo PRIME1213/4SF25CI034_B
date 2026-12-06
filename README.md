@@ -59,4 +59,5 @@ Created 11 new features:
 The project demonstrates practical data analysis skills, including data cleaning, visualization, statistical analysis, and feature engineering.
 
 ## Author
-Add your name and USN here.
+Name : Bipul Kumar Gupta
+USN : 4SF25CI034
